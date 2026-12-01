@@ -56,3 +56,19 @@ Filename: Is the name of the type of resource we are requesting from the host.
 Address: It tells us the IP address where the website is.
 Status: It is a indication whether the request was successful or not.
 
+
+## Virtualisation Basics 
+28 Nov - Pre Security > Computer Fundamentals
+
+In this room we have learned why using virtual servers were more efficent, faster and easier to manage than physical servers. With the help of the hypervisor a system can have
+multiple independent virtual systems, also known as virtual machines, that have their own share of CPU, Memory and Storage. We also learn the types of hypervisor, where type 1 is ideal for more proffesionel areas that needs efficency while type 2 is ideal for faster more test-fail enviroments. Also alternative to virtual machines called containers works on the kernel level of an existing operating system making it much faster and lighter but less isolated. Virtualisation lets one physical server run many systems, so you need fewer physical machines.
+
+Hypervisor: It allows each virtual computer to work independently, controls them and gives them their own share od CPU,memory and storage.
+Hypervisor(Type 1): Runs directly on the physical hardware. They are fast,efficent and ideal for servers.
+Hypervisor(Type 2): Runs in a existing operating system. They are easier to install and ideal for testing and learning.
+Virtual machines (VM): Acts as an independent system in a bigger physical hardware.
+Container: It is an isolated enviorement that runs only one application and has all the necessary components. It operatos on the kernel level of an existing OS.
+
+Security angle: Virtual machines helps with practicing hacking or testing malwares in a isolated enviroments where it doesn't effect the main system it runs on. The containers are 
+less safer options compared to the VM's because they work under the same host OS making them less isolated. But that doesn't mean VM's are fully safe. For example; VM escape attack
+occurs when code running inside of the VM breaks out of it and reaches the Host OS or hypervisor making it potentially a harmful event for stolen datas, disrupting the shares infrastructure or compromise the other VM's.
